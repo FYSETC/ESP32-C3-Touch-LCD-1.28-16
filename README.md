@@ -7,7 +7,7 @@
    - We have updated the installation guide on Safety Guide； 
 
 3. FAQ
-   - Q: How to install to my 3D printer? A: You can watch  [the assembly manual]([(https://wiki.fysetc.com/docs/FLASHFORGEAD5X-3D-Printer-Enclosure-Kit)).
+   - Q: How to install to my 3D printer? A: You can watch  [the assembly manual]([).
    - Q：Does the installation require additional printed fixtures?  A：Not needed
 
 4. Shop
