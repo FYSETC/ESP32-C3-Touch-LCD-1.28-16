@@ -18,32 +18,32 @@ Assembly Steps
 
 4. Note that the display will restart at this point. In your browser, enter the display's IP address：**192.168.0.xxx**
 
-   ![1796441743601](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796441743601.png?raw=true)
+   <img src="assets/1796441743601.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
 5. You will now enter the display's settings page.
 
-   ![1796441793437](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796441793437.png?raw=true)
+   <img src="assets/1796441793437.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
 6. Enter your device name, IP address, serial number, and access code in the fields, then click **Save Printer Settings**.
 
-   ![1796442232137](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796442232137.png?raw=true)
+   <img src="assets/1796442232137.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
 7. The display is now successfully connected to the device.
 
-   ![1796442405164](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796442405164.png?raw=true)
+   <img src="assets/1796442405164.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
 8. The display will show your device status.
 
-   ![1796442640600](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796442640600.png?raw=true)
+   <img src="assets/1796442640600.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
    Standby status：
 
-   ![1796449030730](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796449030730.png?raw=true)
+   <img src="assets/1796449030730.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
    Printing status：
 
-   ![1796449003811](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796449003811.png?raw=true)
+   <img src="assets/1796449003811.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
 9. If you switch to a different printer, click **Clear Printer**, re-enter your device name, IP address, serial number, and access code in the fields, then click **Save Printer Settings**.
 
-   ![1796449455182](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796449455182.png?raw=true)
+   <img src="assets/1796449455182.png" alt="Step 3 - Wi-Fi configuration page" width="400">
