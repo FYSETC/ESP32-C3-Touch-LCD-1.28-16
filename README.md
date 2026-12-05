@@ -1,4 +1,4 @@
-# FYSETC-ESP32-C3-Touch-LCD-1.28-16
+# ESP32-C3-Touch-LCD-1.28-16
 
 1. Project
    This is the project database created by FYSETC for the Bambu Print status display screen kit, making it convenient for you to search for information.
