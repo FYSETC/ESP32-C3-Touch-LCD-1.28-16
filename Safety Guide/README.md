@@ -1,4 +1,4 @@
-# FYSETC-ESP32-C3-Touch-LCD-1.28-16
+# ESP32-C3-Touch-LCD-1.28-16
 
 Assembly Steps
 
