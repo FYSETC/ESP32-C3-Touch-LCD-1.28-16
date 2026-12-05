@@ -4,7 +4,7 @@ Assembly Steps
 
 1. First, take out the display module, power on the device, and wait for the display to light up. Note down your device ID：**BanbuHelper-xxxx**
    
-    <img src="https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796440905027.png"
+    <img src="https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/Safety Guide/assets/1796440905027.png"
      width="200" />
      
    <img src="https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796440905027.png"
