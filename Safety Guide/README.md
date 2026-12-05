@@ -4,37 +4,35 @@ Assembly Steps
 
 1. First, take out the display module, power on the device, and wait for the display to light up. Note down your device ID：**BanbuHelper-xxxx**
 
-    <img src="assets/1796440905027.png" alt="Step 3 - Wi-Fi configuration page" width="500">
+    <img src="assets/1796440905027.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
-3. Use your phone or computer to find the Wi-Fi network named **BanbuHelper-xxxx** and connect to it. Password：bambu1234
-
-   ![1796441106678](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796441106678.png?raw=true)
+2. Use your phone or computer to find the Wi-Fi network named **BanbuHelper-xxxx** and connect to it. Password：bambu1234
    
     <img src="assets/1796441106678.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-5. Open a browser and go to `192.168.4.1`. Enter your **Wi-Fi SSID and password** in the fields, then click：**Save WiFi & Restart**
+3. Open a browser and go to `192.168.4.1`. Enter your **Wi-Fi SSID and password** in the fields, then click：**Save WiFi & Restart**
 
-   ![1796441444847](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796441444847.png?raw=true)
+   <img src="assets/1796441444847.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
-   ![1796441589162](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796441589162.png?raw=true)
+   <img src="assets/1796441589162.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
-6. Note that the display will restart at this point. In your browser, enter the display's IP address：**192.168.0.xxx**
+4. Note that the display will restart at this point. In your browser, enter the display's IP address：**192.168.0.xxx**
 
    ![1796441743601](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796441743601.png?raw=true)
 
-7. You will now enter the display's settings page.
+5. You will now enter the display's settings page.
 
    ![1796441793437](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796441793437.png?raw=true)
 
-8. Enter your device name, IP address, serial number, and access code in the fields, then click **Save Printer Settings**.
+6. Enter your device name, IP address, serial number, and access code in the fields, then click **Save Printer Settings**.
 
    ![1796442232137](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796442232137.png?raw=true)
 
-9. The display is now successfully connected to the device.
+7. The display is now successfully connected to the device.
 
    ![1796442405164](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796442405164.png?raw=true)
 
-10. The display will show your device status.
+8. The display will show your device status.
 
    ![1796442640600](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796442640600.png?raw=true)
 
@@ -46,6 +44,6 @@ Assembly Steps
 
    ![1796449003811](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796449003811.png?raw=true)
 
-11. If you switch to a different printer, click **Clear Printer**, re-enter your device name, IP address, serial number, and access code in the fields, then click **Save Printer Settings**.
+9. If you switch to a different printer, click **Clear Printer**, re-enter your device name, IP address, serial number, and access code in the fields, then click **Save Printer Settings**.
 
    ![1796449455182](https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/blob/main/Safety%20Guide/assets/1796449455182.png?raw=true)
