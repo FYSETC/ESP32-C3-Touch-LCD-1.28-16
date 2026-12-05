@@ -3,7 +3,9 @@
 Assembly Steps
 
 1. First, take out the display module, power on the device, and wait for the display to light up. Note down your device ID：**BanbuHelper-xxxx**
-   
+
+    <img src="assets/1796441444847.png" alt="Step 3 - Wi-Fi configuration page" width="600">
+    
     <img src="https://github.com/FYSETC/FYSETC-ESP32-C3-Touch-LCD-1.28-16/Safety%20Guide/assets/1796440905027.png"
      width="200" />
      
