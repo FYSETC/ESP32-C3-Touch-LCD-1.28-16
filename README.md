@@ -16,8 +16,7 @@
 
 5. Tech Support
 
-Facebook group：https://www.facebook.com/groups/197476557529090/
+Discord: 
+Facebook group: https://www.facebook.com/groups/197476557529090/
+Tech Support Email: support@fysetc.com 
 
-Tech Support Email： hunter@fysetc.com 
-
-Forum：https://forum.fysetc.com/
