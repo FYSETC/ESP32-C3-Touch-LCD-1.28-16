@@ -2,11 +2,11 @@
 
 Assembly Steps
 
-1. First, take out the display module, power on the device, and wait for the display to light up. Note down your device ID：**BanbuHelper-xxxx**
+1. First, take out the display module, power on the device, and wait for the display to light up. Note down your device ID：**BambuHelper-xxxx**
 
     <img src="assets/1796440905027.png" alt="Step 3 - Wi-Fi configuration page" width="200">
 
-2. Use your phone or computer to find the Wi-Fi network named **BanbuHelper-xxxx** and connect to it. Password：bambu1234
+2. Use your phone or computer to find the Wi-Fi network named **BambuHelper-xxxx** and connect to it. Password：bambu1234
    
     <img src="assets/1796441106678.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
