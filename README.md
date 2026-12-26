@@ -41,7 +41,7 @@ Detailed wiring, flashing, setup and FAQ are in the wiki, not in this README:
 ## Repository layout
 
 - `hardware/` — schematic, PCB drawing, 3D STEP, datasheets, and table-top STL files
-- `software/` — 16 MB BambuHelper firmware images, board build flags, and the setup picture guide
+- `software/` — BambuHelper, buddylab and test firmware with one-click flash scripts, board build flags, and the setup picture guide
 
 ## Support
 
