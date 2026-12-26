@@ -1,6 +1,15 @@
-# ESP32-C3-Touch-LCD-1.28-16
+# Bamex 1.28 Touch Monitor Kit
 
-Assembly Steps
+This kit uses ESP32-C3-Touch-LCD-1.28-16 as a desktop printer monitor.
+
+- `firmware/bambuhelper/` — BambuHelper firmware. Double-click `flash.bat` to write it.
+- `firmware/buddylab/` — buddylab firmware. Double-click `flash.bat` to write it.
+- `STL/` — circular backplate and base for the table-top stand.
+- Setup pictures are below.
+
+Flash offsets and the factory test firmware are in `software/README.md`.
+
+## Assembly Steps
 
 1. First, take out the display module, power on the device, and wait for the display to light up. Note down your device ID：**BambuHelper-xxxx**
 

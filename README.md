@@ -54,8 +54,10 @@ Detailed wiring, flashing, setup and FAQ are in the wiki, not in this README:
 ## Repository layout
 
 - `images/` — board photos: back, front, and BambuHelper in use
-- `hardware/` — schematic, PCB drawing, 3D STEP, datasheets, and table-top STL files
-- `software/` — BambuHelper, buddylab and test firmware with one-click flash scripts, board build flags, and the setup picture guide
+- `hardware/` — schematic, PCB drawing, 3D STEP, and datasheets
+- `software/` — factory test firmware, board build flags, and flash offset notes
+- `tools/` — esptool and the shared one-click flash helper
+- `use case/Bamex 1.28 Touch Monitor Kit/` — BambuHelper and buddylab firmware, setup pictures, and table-top STL files
 
 ## Support
 
