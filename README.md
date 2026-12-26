@@ -2,6 +2,19 @@
 
 FYSETC 1.28-inch round touch display board for desktop printer monitoring and small ESP32-C3 touch projects.
 
+<table>
+  <tr>
+    <td align="center"><img src="images/ESP32-C3-Touch-LCD-1.28-16-BOT.jpg" alt="Back of the board, PCB side" width="240"></td>
+    <td align="center"><img src="images/ESP32-C3-Touch-LCD-1.28-16-TOP.jpg" alt="Front of the board, display off" width="240"></td>
+    <td align="center"><img src="images/ESP32-C3-Touch-LCD-1.28-16-bambuhelper.jpg" alt="BambuHelper running on the board" width="240"></td>
+  </tr>
+  <tr>
+    <td align="center">Back (PCB)</td>
+    <td align="center">Front (display off)</td>
+    <td align="center">BambuHelper in use</td>
+  </tr>
+</table>
+
 ## Introduction
 
 ESP32-C3-Touch-LCD-1.28-16 is a round HMI board based on the Espressif ESP32-C3. It combines a 240×240 GC9A01 touch LCD, an external 16 MB SPI flash, and an onboard SHT40 temperature and humidity sensor. USB Type-C and GH1.25 connectors bring out power, USB, I2C, UART and ADC.
@@ -40,6 +53,7 @@ Detailed wiring, flashing, setup and FAQ are in the wiki, not in this README:
 
 ## Repository layout
 
+- `images/` — board photos: back, front, and BambuHelper in use
 - `hardware/` — schematic, PCB drawing, 3D STEP, datasheets, and table-top STL files
 - `software/` — BambuHelper, buddylab and test firmware with one-click flash scripts, board build flags, and the setup picture guide
 
