@@ -13,57 +13,57 @@ Flash offsets and the factory test firmware are in `software/README.md`.
 
 ## Assembly Steps
 
-1. 先将磁吸充电头-母头按压到壳体的孔位上；
+1. Press the magnetic charging connector (female) into the hole in the enclosure;
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-2.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-2. 使用M2x3螺丝将磁吸充电头锁到外壳上
+2. Secure the magnetic charging connector to the enclosure with M2x3 screws
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-3.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-3. 将磁吸充电头-母头的线插到显示屏模块上
+3. Plug the cable of the magnetic charging connector (female) into the display module
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-4.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-4. 将显示屏叩到外壳上，Typ-C口要对其
+4. Fit the display onto the enclosure, making sure the Type-C port is aligned
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-5.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-5. 背面使用M2x6-4pcs螺丝锁紧
+5. Fasten it from the back with 4 × M2x6 screws
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-6.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-6. 使用胶水将D6x2的磁铁粘上，并压平
+6. Glue the D6x2 magnet in place and press it flat
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-7.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-7. 组装底座，从背面的圆孔将磁吸充电头-公头穿进去
+7. Assemble the base by passing the magnetic charging connector (male) through the circular hole on the back
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-8.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-8. 使用M2x3的螺丝将磁吸充电头锁紧，组装完成
+8. Secure the magnetic charging connector with M2x3 screws. Assembly is now complete
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-9.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-9. 将底座的USB充电线差到电源上，即可进行设备调试；
+9. Plug the base's USB charging cable into a power source, and you can then proceed with device setup;
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-10.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-1. Take out the display module, power on the device, and wait for the display to light up. Note down your device ID：**BambuHelper-xxxx**
+1. Take out the display module, power on the device, and wait for the display to light up. Note down your device ID: **BambuHelper-xxxx**
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-11.png" alt="Step 3 - Wi-Fi configuration page" width="300">
 
-2. Use your phone or computer to find the Wi-Fi network named **BambuHelper-xxxx** and connect to it. Password：bambu1234
+2. Use your phone or computer to find the Wi-Fi network named **BambuHelper-xxxx** and connect to it. Password: bambu1234
    
     <img src="assets/Bamex_1.28_Touch_Monitor_images-12.png" alt="Step 3 - Wi-Fi configuration page" width="500">
 
-3. Open a browser and go to `192.168.4.1`. Enter your **Wi-Fi SSID and password** in the fields, then click：**Save WiFi & Restart**
+3. Open a browser and go to `192.168.4.1`. Enter your **Wi-Fi SSID and password** in the fields, then click: **Save WiFi & Restart**
 
    <img src="assets/Bamex_1.28_Touch_Monitor_images-13.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
    <img src="assets/Bamex_1.28_Touch_Monitor_images-14.png" alt="Step 3 - Wi-Fi configuration page" width="400">
 
-4. Note that the display will restart at this point. In your browser, enter the display's IP address：**192.168.0.xxx**
+4. Note that the display will restart at this point. In your browser, enter the display's IP address: **192.168.0.xxx**
 
    <img src="assets/Bamex_1.28_Touch_Monitor_images-15.png" alt="Step 3 - Wi-Fi configuration page" width="300">
 
@@ -83,13 +83,13 @@ Flash offsets and the factory test firmware are in `software/README.md`.
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-20.png" alt="Step 3 - Wi-Fi configuration page" width="300">
 
-    Standby status：
+    Standby status:
 
     
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-20.png" alt="Step 3 - Wi-Fi configuration page" width="300">
 
-    Printing status：
+    Printing status:
 
     <img src="assets/Bamex_1.28_Touch_Monitor_images-22.png" alt="Step 3 - Wi-Fi configuration page" width="300">
 
